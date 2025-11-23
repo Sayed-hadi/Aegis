@@ -1,0 +1,37 @@
+Ultrasonic Testing Thickness Survey Report (Long Term Corrosion Rate)
+Thickness Measurement (mm)
+Line Information CML Description Dates
+Current Thickness Readings
+Remarks Pipeline Number I/V DI LMC Size (in) poT mottoB htroN htuoS tsaE tseW
+Minimum
+Original Minimum Corrosion
+Required Remaining Next Inspection
+Design Elbow Outer Elbow Inner Thickness Reading Rate Thickness Life (years) Date Piping Element Original Date of Last Thickness Radius / Tee Radius (mm) (mm) (mm/yr) (mm) Description Reading Dates Inspection
+1 2 3 4 5
+0 0.00 #DIV/0! #DIV/0! #DIV/0!
+Note 1 : Corrosion rate was found 0.00 mm, the corrosion rate was taken to be as similar elements in the same line / service.
+Note 2: Temperature correction factor was considered and all actual thickness readings was reduced by 7%.
+Inspected By: Prepared By: Reviewed By:
+Ultrasonic Testing Thickness Survey Report (Short Term Corrosion Rate)
+Line Information CML Description Dates Thickness Readings (mm)
+Remarks
+Pipeline Number I/V CML ID Size (in)
+#DIV/0! #DIV/0! #DIV/0!
+Note 1 : Corrosion rate was found 0.00 mm, the corrosion rate was taken to be as similar elements in the same line / service.
+Note 2: Temperature correction factor was considered and all actual thickness readings was reduced by 7%.
+Inspected By: Prepared By: Reviewed By:
+setaR
+noisorroC
+)raey/mm( Minimum
+Required Remaining Next Inspection
+Thickness Life (years) Date
+Piping Element Date of Previous Date of Last Design Previous Current (mm)
+Description Inspection Inspection Thickness Thickness Thickness
+NOTES:
+Note 1 : The actual thickness was found more than original thickness,higher corrosion rate was taken as similar with the same line and the same calculated in short term.
+Note 2 : The actual thickness was found more than original thickness, so the highest pipe schedule were used as new original thickness
+Note 2 : The actual thickness was found more than original thickness,so the original thickness are 12.5% increase.
+Note 2 : The actual thickness was found more than original thickness,so the original thickness are 12.5% decrease.
+Note : Due to 0.00 mm corrosion allowance, as a result remaining life become negative value. The next inspection date were consider as 10 years interval as per API 570.
+Note : Due to 0.00 mm corrosion allowance, the minimum required thickness were deducted by 12.5% from it's design thickness.
+Note 2: Temperature correction factor was considered and all actual thickness readings was reduced by 7%.
